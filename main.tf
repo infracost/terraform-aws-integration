@@ -36,6 +36,8 @@ locals {
   })
 }
 
+# Infracost Cloud can only assume roles whose name starts with "infracost".
+# Keep that prefix if you copy or change this resource.
 resource "aws_iam_role" "cross_account_role" {
   name               = "infracost-readonly${var.role_suffix}"
   assume_role_policy = local.infracost_trust_policy

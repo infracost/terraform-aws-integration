@@ -16,7 +16,7 @@ variable "is_management_account" {
 }
 
 variable "role_suffix" {
-  description = "The suffix for the role name. This can be used if you need to create multiple roles in the same account for testing purposes."
+  description = "The suffix for the role name. This can be used if you need to create multiple roles in the same account for testing purposes. The role is always named infracost-readonly<suffix>, because Infracost Cloud can only assume roles whose name starts with infracost."
   type        = string
   default     = ""
 }
