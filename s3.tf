@@ -33,7 +33,6 @@ resource "aws_iam_policy" "s3_access_policy" {
         Effect : "Allow"
         Action : [
           "s3:GetObject",
-          "s3:HeadObject",
         ]
         Resource : [for arn in local.all_s3_bucket_arns : "${arn}/*"]
       }
